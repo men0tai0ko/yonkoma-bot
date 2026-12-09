@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "宇宙船のコックピットにて",
+    "path": "comics/2026-12-09.svg",
+    "source": "fallback"
+  },
+  {
     "date": "2026-12-08",
     "title": "図書館の自習室にて",
     "path": "comics/2026-12-08.svg",
@@ -351,12 +357,6 @@
     "date": "2026-10-11",
     "title": "ラーメン屋のカウンターにて",
     "path": "comics/2026-10-11.svg",
-    "source": "fallback"
-  },
-  {
-    "date": "2026-10-10",
-    "title": "満員電車の中にて",
-    "path": "comics/2026-10-10.svg",
     "source": "fallback"
   }
 ]
