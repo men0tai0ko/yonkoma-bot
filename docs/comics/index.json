@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "満員電車の中にて",
+    "path": "comics/2026-12-28.svg",
+    "source": "fallback"
+  },
+  {
     "date": "2026-12-27",
     "title": "エレベーターの中にて",
     "path": "comics/2026-12-27.svg",
@@ -351,12 +357,6 @@
     "date": "2026-10-30",
     "title": "実家の台所にて",
     "path": "comics/2026-10-30.svg",
-    "source": "fallback"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "スーパーの特売コーナーにて",
-    "path": "comics/2026-10-29.svg",
     "source": "fallback"
   }
 ]
